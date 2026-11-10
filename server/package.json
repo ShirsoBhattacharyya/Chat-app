@@ -4,7 +4,7 @@
   "description": "It's a real-time chatting application built by using socket.io. This project helped me in understanding how to implement socket.io and build a real-time chat app.",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon index.js"
+    "start": "node init && nodemon index.js"
   },
   "repository": {
     "type": "git",
